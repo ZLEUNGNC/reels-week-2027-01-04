@@ -9,4 +9,4 @@ Finished videos, hosted here so they can be posted. The folders are the same as 
 
 A video's link is its place in the folders, so nothing is moved once it has been scheduled.
 
-Reels made before 31 December 2026 stay in [Reel-store](https://github.com/ZLEUNGNC/Reel-store/tree/quant-reels), branch `quant-reels`, with the links they already have. Some of them are posted in this week too.
+The reels from the last batch of 2026 that are planned for this week or in the bank are here too, moved from Reel-store on 31 December.
